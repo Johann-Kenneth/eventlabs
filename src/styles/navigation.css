@@ -258,7 +258,7 @@
 
 @media (max-width: 960px) {
   .topnav { flex-wrap: nowrap; gap: 10px; }
-  .topnav-brand img { width: 200px; }
+  .topnav-brand img { width: 160px; }
 
   .topnav-burger {
     order: 3;
@@ -314,4 +314,47 @@
 @media (max-width: 380px) {
   .topnav-brand img { width: 140px; }
   .topnav-quote { padding: 0 10px; gap: 6px; }
+}
+/* Smaller contact bubble on phones */
+@media (max-width: 767px) {
+  .bubble {
+    right: 14px;
+    bottom: 20px;
+    gap: 10px;
+  }
+
+  .bubble-toggle {
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    gap: 0;
+    border-radius: 50%;
+    box-shadow: 0 6px 16px rgba(229, 9, 20, 0.4);
+  }
+
+  .bubble-toggle svg { width: 21px; height: 21px; }
+
+  /* hides the "Let's talk" text but keeps it for screen readers */
+  .bubble-toggle span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .bubble-options {
+    width: min(260px, calc(100vw - 28px));
+    padding: 8px;
+    border-radius: 14px;
+  }
+
+  .bubble-options p { padding: 4px 6px 6px; font-size: 16px; }
+  .bubble-options p small { display: none; }
+  .bubble-options a { gap: 10px; margin-top: 6px; padding: 9px; }
+  .bubble-options i { width: 34px; height: 34px; }
+  .bubble-options i svg { width: 18px; height: 18px; }
+  .bubble-options strong { font-size: 14px; }
+  .bubble-options small { font-size: 10.5px; }
 }
