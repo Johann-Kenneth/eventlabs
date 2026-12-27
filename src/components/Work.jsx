@@ -311,7 +311,7 @@ function Work({ onOpen }) {
     >
       <div className="work-head">
         <div className="tag">
-          02 / 05
+          02 / 06
         </div>
 
         <div>

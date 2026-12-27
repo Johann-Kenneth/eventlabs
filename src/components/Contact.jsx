@@ -1,7 +1,7 @@
 function Contact() {
   return (
     <section className="contact section" id="contact">
-      <div className="tag">05 / 05</div>
+      <div className="tag">06 / 06</div>
 
       <div className="contact-main">
         <p className="eyebrow">HAVE AN EVENT IN MIND?</p>

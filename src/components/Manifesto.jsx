@@ -104,7 +104,7 @@ function Manifesto() {
 
   return (
     <section className="manifesto section" ref={ref}>
-      <div className="tag">01 / 05</div>
+      <div className="tag">01 / 06</div>
 
       <div className="manifesto-content">
         <p className="eyebrow">
