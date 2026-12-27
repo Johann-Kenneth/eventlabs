@@ -89,7 +89,9 @@ function Testimonials() {
           />
           {!playing && (
             <button type="button" onClick={play} aria-label="Play video testimonial">
-              ▶
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5v14l11-7z" />
+                </svg>
             </button>
           )}
           <figcaption>
@@ -160,7 +162,9 @@ function Testimonials() {
           <div className="voices-controls">
             <span>{current + 1} / {quotes.length}</span>
             <button type="button" onClick={() => setStopped(!stopped)} aria-label={stopped ? "Start auto slide" : "Pause auto slide"}>
-              {stopped ? "▶" : "❚❚"}
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d={stopped ? "M8 5v14l11-7z" : "M6 5h4v14H6zM14 5h4v14h-4z"} />
+                </svg>
             </button>
             <button type="button" onClick={() => step(-1)} aria-label="Previous testimonial">←</button>
             <button type="button" onClick={() => step(1)} aria-label="Next testimonial">→</button>

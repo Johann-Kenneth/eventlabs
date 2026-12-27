@@ -64,7 +64,9 @@ function ContactBubble() {
               <strong>WhatsApp</strong>
               <small>Chat with our team</small>
             </span>
-            <b aria-hidden="true">↗</b>
+            <b aria-hidden="true"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+              <path d="M6 18L18 6M8 6h10v10" />
+            </svg></b>
           </a>
 
           <a
@@ -81,7 +83,9 @@ function ContactBubble() {
               <strong>Email</strong>
               <small>{EMAIL}</small>
             </span>
-            <b aria-hidden="true">↗</b>
+            <b aria-hidden="true"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+              <path d="M6 18L18 6M8 6h10v10" />
+            </svg></b>
           </a>
         </div>
       )}
@@ -151,7 +155,9 @@ function Nav() {
       </nav>
 
       <a href="#contact" className="topnav-quote" data-cursor="QUOTE">
-        Get a Quote <span aria-hidden="true">↗</span>
+        Get a Quote <span aria-hidden="true"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+          <path d="M6 18L18 6M8 6h10v10" />
+        </svg></span>
       </a>
 
       <button
