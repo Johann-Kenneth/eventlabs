@@ -74,12 +74,15 @@ function WorkCard({ event, onOpen }) {
         <div className="work-shade" />
 
         <span className="work-num">{event.number}</span>
-        <span className="work-open">OPEN PROJECT ↗</span>
 
         <div className="work-title">
           <small>{event.category}</small>
           <strong>{event.title}</strong>
-        </div>
+
+          <button type="button" className="work-cta">
+            View gallery &amp; details <span aria-hidden="true">→</span>
+          </button>
+       </div>
       </div>
 
       <div className="work-info">

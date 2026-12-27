@@ -10,6 +10,7 @@ import EventOverlay from "./components/EventOverlay";
 import Capabilities from "./components/Capabilities";
 import Audience from "./components/Audience";
 import Contact from "./components/Contact";
+import Testimonials from "./components/Testimonials";
 
 import "./styles/index.css";
 
@@ -32,11 +33,15 @@ export default function App() {
       <Nav />
 
       <main>
+        <span id="home" />
         <Hero loaded={loaded} />
+        <span id="about" />
         <Manifesto />
         <Work onOpen={setSelected} />
         <Capabilities />
+        <span id="audience" />
         <Audience />
+        <Testimonials />
         <Contact />
       </main>
 

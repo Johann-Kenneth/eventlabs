@@ -260,7 +260,7 @@ function Capabilities() {
       ref={ref}
     >
       <div className="cap-top">
-        <div className="tag">03 / 05</div>
+        <div className="tag">03 / 06</div>
 
         <div className="cap-heading">
           <p className="eyebrow">WHAT WE DO</p>

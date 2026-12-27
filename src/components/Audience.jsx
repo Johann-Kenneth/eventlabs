@@ -231,7 +231,7 @@ function Audience() {
   return (
     <section className="audience section" ref={ref}>
       <div className="audience-top">
-        <div className="tag">04 / 05</div>
+        <div className="tag">04 / 06</div>
 
         <div className="audience-heading">
           <p className="eyebrow">BUILT FOR</p>

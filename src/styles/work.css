@@ -638,3 +638,42 @@ and
     display: none;
   }
 }
+.work-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 20px;
+  padding: 14px 22px;
+  border: 0;
+  border-radius: 40px;
+  background: var(--red);
+  color: #fff;
+  font: 700 14px Arial, Helvetica, sans-serif;
+  cursor: pointer;
+}
+
+.work-cta span {
+  animation: cta-nudge 1.4s ease-in-out infinite;
+}
+
+.work-card:hover .work-cta {
+  background: #fff;
+  color: #000;
+}
+
+@keyframes cta-nudge {
+  50% { transform: translateX(6px); }
+}
+
+@media (max-width: 767px) {
+  .work-cta {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .work-cta span { animation: none; }
+}
